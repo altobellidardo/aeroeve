@@ -1,6 +1,7 @@
 import { defineAgent } from "eve";
+import { getOpenRouterModel } from "./lib/model";
 
 export default defineAgent({
-  model: "openai/gpt-6-luna-fast",
-  reasoning: "high",
+  model: getOpenRouterModel(),
+  modelContextWindowTokens: 128_000,
 });
